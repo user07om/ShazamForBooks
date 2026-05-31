@@ -1,0 +1,17 @@
+# Secret environment variables — NEVER commit
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# History and logs
+.history
+*.log
+
+# Virtual environment
+bookscanner-env/
+venv/
+.venv/
+.envio/
