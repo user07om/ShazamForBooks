@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/4c8e9169-6f6c-49ba-a2b7-6d5164633d92
+
 # 📚 Shazam for Books
 
 > Point your webcam at a book cover. It detects, scans, and identifies — automatically.
